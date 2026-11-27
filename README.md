@@ -1,0 +1,12 @@
+# FreeVisuals website
+
+Static landing page for FreeVisuals. GitHub Pages serves the repository root; `dist/` mirrors the same page for the retained Sites hosting manifest.
+
+- Support: https://boosty.to/zh3telsh
+- Mod source: https://github.com/pullskryt/FreeVisuals
+- 9 visible feature groups plus performance settings, based on the mod catalog.
+- Canvas cursor ribbon uses a continuous sampled curve and damping in seconds; it stops when idle, hidden or reduced motion is requested.
+
+No build step. For a local preview: `python -m http.server 8767 --bind 127.0.0.1`.
+
+Keep `index.html` and `dist/index.html` synchronized when publishing.
