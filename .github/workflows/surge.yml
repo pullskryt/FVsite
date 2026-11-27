@@ -1,0 +1,30 @@
+name: Publish to Surge
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: surge-production
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Prepare static files
+        run: |
+          mkdir publish
+          cp index.html icon.png publish/
+      - name: Publish freev.surge.sh
+        run: npx --yes surge@0.58.0 ./publish freev.surge.sh
+        env:
+          SURGE_TOKEN: ${{ secrets.SURGE_TOKEN }}
