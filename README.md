@@ -10,3 +10,5 @@ Static landing page for FreeVisuals. GitHub Pages serves the repository root; `d
 No build step. For a local preview: `python -m http.server 8767 --bind 127.0.0.1`.
 
 Keep `index.html` and `dist/index.html` synchronized when publishing.
+
+Download buttons point to the FreeVisuals 0.7.0-alpha.8 bundle release. The hero also links to the standalone JAR and release notes; update both HTML copies together.
