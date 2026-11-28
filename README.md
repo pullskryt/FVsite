@@ -11,6 +11,6 @@ No build step. For a local preview: `python -m http.server 8767 --bind 127.0.0.1
 
 Keep `index.html` and `dist/index.html` synchronized when publishing.
 
-Download buttons point to the FreeVisuals 0.7.0-alpha.17 bundle release. The hero also links to the standalone JAR and release notes; update both HTML copies together.
+Download buttons point to the FreeVisuals 0.7.0-alpha.18 bundle release. The hero also links to the standalone JAR and release notes; update both HTML copies together.
 
-Alpha.17 adds Freecam, pearl binding, projectile trajectories/impact, kill fragments/skull, local media HUD, room microphone toggle, opt-in UNO and visible-auction notifications. All source and download links target the alpha.17 release. Production deploy: GitHub Actions → `freev.surge.sh`.
+Alpha.18 adds Freecam, pearl binding, projectile trajectories/impact, kill fragments/skull, local media HUD, room microphone toggle, opt-in UNO and visible-auction notifications. All source and download links target the alpha.18 release. Production deploy: GitHub Actions → `freev.surge.sh`.
