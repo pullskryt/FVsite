@@ -23,7 +23,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir publish
-          cp index.html icon.png publish/
+          cp index.html icon.png icon-legit.png publish/
       - name: Publish freev.surge.sh
         run: npx --yes surge@0.58.0 ./publish freev.surge.sh
         env:
